@@ -1,18 +1,17 @@
-Installing is really easy.
+The installation proecess of swapy is pretty easy.
+Just follow the steps described below.
 
-### Windows
-You must have [Python 3](https://www.python.org/ftp/python/3.6.4/python-3.6.4.exe) installed.<br>
-Then you can use following command to install swapy:
-```
-pip install swapy
-```
-Now you can use swapy on every Python module globally.
+## Before installation
+- Make sure Python 3 is installed
 
-### Linux
-On Linux you also must Python 3 to be installed. Just use your environment specific package manager to install it.<br>
-An example at a Debian environment: `sudo apt-get install python3`.<br>
-Then you can use the following command to install swapy:
-```
-pip3 install swapy
-```
-Now you can use swapy on every Python module globally.
+
+## Installation on Windows
+Install swapy globally with the following command:
+
+``pip install swapy``
+
+## Installation on Linux
+
+Install swapy globally with the following command
+
+``pip3 install swapy``
