@@ -12,4 +12,4 @@ That's how I came up with swapy.
 
 ### Philosophy behind swapy
 
-As mentioned above swapy's primary goal is easy and modular development. Another goal is providing a good documentation, comparable to that of other frameworks such as Flask. This helps beginners to be able to understand and build APIs without deep knowledge of web development and APIs. In addition, the core features such as auto documentations, middlewares and database ORMs are part of the standard library rather than extension.
+As mentioned above swapy's primary goal is easy and modular development. Another goal is providing a good documentation, comparable to that of other frameworks such as Flask. This helps beginners to be able to understand and build APIs without deep knowledge of web development and APIs. In addition, the core features such as auto documentations, middlewares and database ORMs are part of the standard library rather than extensions.
