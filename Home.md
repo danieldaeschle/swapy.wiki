@@ -12,3 +12,6 @@ Welcome to the swapy wiki!
 * [Linux](https://github.com/danieldaeschle/swapy/wiki/Installation#installation-on-linux)
 
 [Quickstart](https://github.com/danieldaeschle/swapy/wiki/Quickstart)
+* [Minimal Application](https://github.com/danieldaeschle/swapy/wiki/Quickstart#minimal-application)
+* [Routing](https://github.com/danieldaeschle/swapy/wiki/Quickstart#routing)
+* [Modules](https://github.com/danieldaeschle/swapy/wiki/Quickstart#modules)
