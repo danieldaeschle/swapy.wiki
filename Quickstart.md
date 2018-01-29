@@ -89,7 +89,7 @@ def index():
 ```
 
 ## Modules
-You can create multiple files like this. An example of a project structur:
+You can create multiple files like this. An example of a project structure:
 ```
 myproject/
   - app.py
