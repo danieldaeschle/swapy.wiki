@@ -78,6 +78,15 @@ def root():
     return 'Removed swapy!'
 ...
 ```
+<br>Another nice feature is that you can add multiples routes to one function. Look at the next example!
+```Python
+...
+@on()
+@on('/home')
+def index():
+    return 'Welcome to swapy!'
+...
+```
 
 ## Modules
 You can create multiple files like this. An example of a project structur:
