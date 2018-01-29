@@ -1,4 +1,4 @@
-### Minimal Application
+## Minimal Application
 
 There are multiple ways to do it (choose which you prefer):
 
@@ -31,5 +31,76 @@ if __name__ == '__main__':
 
 `run()` runs the test server. You can use `debug=True` for the debug and hot reload mode. Also `host='0.0.0.0'` and `port=80` are possible arguments.
 
-### Routing
-*Cooming Soon...*
+## Routing
+You can create multiple functions with the same name. It doesn't matter how the name is.
+```Python
+...
+@on(methods=['GET'])
+def root():
+    return 'Hello swapy!'
+
+@on(methods=['POST'])
+def root():
+    return 'Created swapy!'
+
+@on(methods=['DELETE'])
+def root():
+    return 'Removed swapy!'
+...
+```
+This is **ugly**! There are two other ways to do it. I prefer the last one but the next one is shorter :)
+
+On the next example you see that the function root gets the parameter `reg`. It is the parameter for the request object. You can use it but you don't have to like you see in other examples.
+```Python
+...
+@on()
+def root(req):
+    if req.method == 'GET':
+        return 'Hello swapy!'
+    if req.method == 'POST':
+        return 'Created swapy!'
+    if req.method == 'DELETE':
+        return 'Removed swapy!'
+...
+```
+```Python
+...
+@on_get()
+def root():
+    return 'Hello swapy!'
+
+@on_post()
+def root():
+    return 'Created swapy!'
+
+@on_delete()
+def root():
+    return 'Removed swapy!'
+...
+```
+
+## Modules
+You can create multiple files like this. An example of a project structur:
+```
+myproject/
+  - app.py
+  - authentication.py
+```
+Now you want to include the `authentication` module into the `app` module.
+```Python
+form swapy import include
+import authentication
+
+include(authentication)
+...
+```
+What does it do?
+It merges the route rules from `authentication` into `app`.
+
+If you want to set a prefix for the `authentication` module in `app` just use:
+```Python
+...
+include(authentication, prefix='auth')
+...
+```
+Pretty easy! ❤️
