@@ -1,7 +1,8 @@
 ## Minimal Application
 
-There are multiple ways to do it (choose which you prefer):
+There are multiple ways to create a minimal application (choose which you prefer):
 
+### Way 1
 ```Python
 from swapy import on, run
 
@@ -12,7 +13,7 @@ def root():
 if __name__ == '__main__':
     run()
 ```
-**or**
+### Way 2
 ```Python
 import swapy
 
@@ -23,6 +24,9 @@ def root():
 if __name__ == '__main__':
     swapy.run()
 ```
+
+***
+
 `import swapy` imports the swapy module.
 
 `@on()` registers the function as a route. `@on()` is the same as `@on('/')`.
@@ -78,7 +82,8 @@ def root():
     return 'Removed swapy!'
 ...
 ```
-<br>Another nice feature is that you can add multiples routes to one function. Look at the next example!
+The difference between the first and the last example is that ˋ@on()ˋ can route multiple HTTP methods (as defaukt it routes alls methods) comparing to ˋ@on_get()ˋ. ˋ@on_get()ˋ can only route one HTTP method.<br>
+Another nice feature is that you can add multiples routes to one function. Look at the next example!
 ```Python
 ...
 @on()
