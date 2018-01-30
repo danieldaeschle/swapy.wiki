@@ -82,7 +82,10 @@ def root():
     return 'Removed swapy!'
 ...
 ```
-The difference between the first and the last example is that ˋ@on()ˋ can route multiple HTTP methods (as defaukt it routes alls methods) comparing to ˋ@on_get()ˋ. ˋ@on_get()ˋ can only route one HTTP method.<br>
+The difference between the first and the last example is that ˋ@on()ˋ can route multiple HTTP methods (as defaukt it routes alls methods) comparing to ˋ@on_get()ˋ. ˋ@on_get()ˋ can only route one HTTP method.
+
+***
+
 Another nice feature is that you can add multiples routes to one function. Look at the next example!
 ```Python
 ...
