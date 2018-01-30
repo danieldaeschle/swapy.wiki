@@ -50,7 +50,7 @@ def root():
 ```
 This is **ugly**! There are two other ways to do it. I prefer the last one but the next one is shorter :)
 
-On the next example you see that the function root gets the parameter `reg`. It is the parameter for the request object. You can use it but you don't have to like you see in other examples.
+On the next example you see that the function root gets the parameter `reg`. It is the parameter for the request object. You can use it but you don't have to, like you see in other examples.
 ```Python
 ...
 @on()
