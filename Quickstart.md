@@ -2,7 +2,7 @@
 
 There are multiple ways to create a minimal application (choose which you prefer):
 
-### Way 1
+**Import every function**
 ```Python
 from swapy import on, run
 
@@ -13,7 +13,7 @@ def root():
 if __name__ == '__main__':
     run()
 ```
-### Way 2
+**Only import the module**
 ```Python
 import swapy
 
