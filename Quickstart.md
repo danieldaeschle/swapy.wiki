@@ -31,7 +31,7 @@ if __name__ == '__main__':
 
 `@on()` registers the function as a route. `@on()` is the same as `@on('/')`.
 
-`return 'Hello World!'` returns the String `Hello World` as response with `Content-Type: text/plain` header.
+`return 'Hello World!'` returns the string `Hello World` as response with `Content-Type: text/plain` header.
 
 `run()` runs the test server. You can use `debug=True` for the debug and hot reload mode. Also `host='0.0.0.0'` and `port=80` are possible arguments.
 
