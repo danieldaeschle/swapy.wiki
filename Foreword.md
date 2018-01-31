@@ -1,6 +1,6 @@
 ### What is swapy?
 
-Swapy is a python microframework for building web APIs and web applications. It is primarily intended to create REST APIs. However it is also suitable to create normal HTML websites.
+Swapy is a python microframework for building web APIs and web applications. It is primarily intended to create REST APIs. However, it is also suitable to create normal HTML websites.
 
 ### Why another framework?
 
