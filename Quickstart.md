@@ -1,8 +1,7 @@
 ## Minimal Application
 
-There are multiple ways to create a minimal application (choose which you prefer):
+Create a minimal application is very simple! Look at the following example:
 
-**Import every function**
 ```Python
 from swapy import on, run
 
@@ -12,17 +11,6 @@ def root():
 
 if __name__ == '__main__':
     run()
-```
-**Only import the module**
-```Python
-import swapy
-
-@swapy.on()
-def root():
-    return 'Hello swapy!'
-
-if __name__ == '__main__':
-    swapy.run()
 ```
 
 ***
