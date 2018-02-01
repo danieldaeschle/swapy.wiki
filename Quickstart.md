@@ -3,14 +3,14 @@
 Create a minimal application is very simple! Look at the following example:
 
 ```Python
-from swapy import on, run
+import swapy
 
-@on()
+@swapy.on()
 def root():
     return 'Hello swapy!'
 
 if __name__ == '__main__':
-    run()
+    swapy.run()
 ```
 
 ***
@@ -27,15 +27,15 @@ if __name__ == '__main__':
 You can create multiple functions with the same name. It doesn't matter how the name is.
 ```Python
 ...
-@on(methods=['GET'])
+@swapy.on(methods=['GET'])
 def root():
     return 'Hello swapy!'
 
-@on(methods=['POST'])
+@swapy.on(methods=['POST'])
 def root():
     return 'Created swapy!'
 
-@on(methods=['DELETE'])
+@swapy.on(methods=['DELETE'])
 def root():
     return 'Removed swapy!'
 ...
@@ -45,7 +45,7 @@ This is **ugly**! There are two other ways to do it. I prefer the last one but t
 The next example shows that the function root gets the parameter `reg`. It is the parameter for the request object. You can use it but you don't have to as you see in other examples.
 ```Python
 ...
-@on()
+@swapy.on()
 def root(req):
     if req.method == 'GET':
         return 'Hello swapy!'
@@ -57,15 +57,15 @@ def root(req):
 ```
 ```Python
 ...
-@on_get()
+@swapy.on_get()
 def root():
     return 'Hello swapy!'
 
-@on_post()
+@swapy.on_post()
 def root():
     return 'Created swapy!'
 
-@on_delete()
+@swapy.on_delete()
 def root():
     return 'Removed swapy!'
 ...
@@ -77,8 +77,8 @@ The difference between the first and the last example is that `@on()` can route 
 Another nice feature is that you can add multiple routes to one function. Look at the next example!
 ```Python
 ...
-@on()
-@on('/home')
+@swapy.on()
+@swapy.on('/home')
 def index():
     return 'Welcome to swapy!'
 ...
@@ -96,7 +96,7 @@ Now you want to include the `authentication` module into the `app` module.
 from swapy import include
 import authentication
 
-include(authentication)
+swapy.include(authentication)
 ...
 ```
 What does it do?
@@ -105,7 +105,7 @@ It merges the route rules from `authentication` into `app`.
 If you want to set a prefix for the `authentication` module in `app` just use:
 ```Python
 ...
-include(authentication, prefix='auth')
+swapy.include(authentication, prefix='auth')
 ...
 ```
 Pretty easy! ❤️
