@@ -15,3 +15,5 @@ Welcome to the swapy wiki!
 * [Minimal Application](https://github.com/danieldaeschle/swapy/wiki/Quickstart#minimal-application)
 * [Routing](https://github.com/danieldaeschle/swapy/wiki/Quickstart#routing)
 * [Modules](https://github.com/danieldaeschle/swapy/wiki/Quickstart#modules)
+
+[Dive Deeper](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper)
