@@ -93,7 +93,7 @@ myproject/
 ```
 Now you want to include the `authentication` module into the `app` module.
 ```Python
-from swapy import include
+import swapy
 import authentication
 
 swapy.include(authentication)
