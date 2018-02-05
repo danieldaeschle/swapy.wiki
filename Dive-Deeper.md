@@ -45,7 +45,7 @@ swapy.ssl('127.0.0.1')
 ...
 ```
 This allows you to use automatically generated SSL certificates for tests.
-The path parameters have to be defined in normal case. Otherwise, you have to install the python library `OpenSSL` using pip or easy_install.
+The path parameters have to be defined normally. Otherwise, you have to install the python library `OpenSSL` using pip or easy_install.
 
 Otherwise, you must add the path to your certificates (without file extensions).
 ```Python
