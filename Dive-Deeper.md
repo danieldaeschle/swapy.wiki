@@ -87,6 +87,47 @@ use(JsonMiddleware)
 If you include another module, this is not affected from the middleware.
 You have to use middlewares in every module seperatly.
 
+***
+You also can add a middleware to a single route.
+Because middlewares are just only decorators you can decorate the route below the `on()` decorator.
+
+Example:
+```Python
+...
+@on()
+@JsonMiddleware
+def root():
+    return {'message': 'Hello swapy!'}
+...
+```
+
+#### JsonMiddleware
+Parses the output from the route to a JSON string.
+
+Possible output types are:
+* str
+* dict
+* list
+* int
+* float
+* None
+* bool
+
+#### HtmlMiddleware
+Appends the `Content-Type: application/json` header to the response which makes the browser treating the content as HTML.
+
+#### CorsMiddleware
+Appends some CORS headers to the response.
+
+What is CORS? [Read this article](https://de.wikipedia.org/wiki/Cross-Origin_Resource_Sharing)
+
+#### ExpectKeysMiddleware
+This middleware catches every KeyError and send an error response to the client with status code `400`.
+You can use it when you want to receive a JSON payload which should have some data which you expect.
+
+*Warning:*
+It does not serialize the incoming data or return a detailed error to the client.
+
 ### Exception Handlers
 *Coming Soon...*
 
