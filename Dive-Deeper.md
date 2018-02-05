@@ -1,4 +1,4 @@
-### Shared Directory
+## Shared Directory
 If you want to share a directory directly over swapy you can simply use:
 ```Python
 ...
@@ -9,7 +9,7 @@ In this case the directory `shared` can be reached over `http://yourip/shared`.
 If you use a different directory instead of `shared` the endpoint remains `/shared`.
 For example you can share your `css` or `js` files in this directory.
 
-### Environment Variables
+## Environment Variables
 You need global variables to get access from all modules?
 Simple use environment variables. It is very simple!
 
@@ -35,7 +35,7 @@ swapy.set_env('my_key', 'my_value')
 ...
 ```
 
-### SSL
+## SSL
 **This is only for test purposes!**
 
 All you need is your IP / Domain and optionally a path to your cert files.
@@ -54,7 +54,7 @@ swapy.ssl('127.0.0.1', 'path/to/cert')
 ...
 ```
 
-### Middlewares
+## Middlewares
 There are actually some built in middlewares available:
 * JsonMiddleware
 * HtmlMiddleware
@@ -101,7 +101,7 @@ def root():
 ...
 ```
 
-#### JsonMiddleware
+### JsonMiddleware
 Parses the output from the route to a JSON string.
 
 Possible output types are:
@@ -113,29 +113,64 @@ Possible output types are:
 * None
 * bool
 
-#### HtmlMiddleware
+### HtmlMiddleware
 Appends the `Content-Type: application/json` header to the response which makes the browser treating the content as HTML.
 
-#### CorsMiddleware
+### CorsMiddleware
 Appends some CORS headers to the response.
 
 What is CORS? [Read this article](https://de.wikipedia.org/wiki/Cross-Origin_Resource_Sharing)
 
-#### ExpectKeysMiddleware
+### ExpectKeysMiddleware
 This middleware catches every KeyError and send an error response to the client with status code `400`.
 You can use it when you want to receive a JSON payload which should have some data which you expect.
 
 *Warning:*
 It does not serialize the incoming data or return a detailed error to the client.
 
-### Exception Handlers
+## Exception Handlers
+Exception handlers catches errors and return some data to the client.
+
+There are a few built in handlers:
+* DefaultException
+* JsonException
+
+You can use an exception handler by the following code:
+```Python
+from swapy.middlewares import JsonException
+import swapy
+
+swapy.error(JsonException)
+```
+In this case the exception handler is no decorator. You can only use a handler module specific.
+This code above catches all error except 404 errors.
+
+For 404 errors you have to use:
+```Python
+...
+swapy.not_found(JsonException)
+...
+```
+This covers 404 errors :)
+
+### DefaultException
+It simply returns the error as text.
+
+### JsonException
+It returns the error in a JSON string.
+
+Example:
+```JSON
+{
+    "message": "TypeError: ..."
+}
+```
+
+## Config
 *Coming Soon...*
 
-### Config
+## Cookies
 *Coming Soon...*
 
-### Cookies
-*Coming Soon...*
-
-### Sessions
+## Sessions
 *Coming Soon...*
