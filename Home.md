@@ -23,3 +23,5 @@ Welcome to the swapy wiki!
 * [Middlewares](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#middlewares)
 * [Exception Handlers](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#exception-handlers)
 * [Config](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#config)
+* [Cookies](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#cookies)
+* [Sessions](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#sessions)
