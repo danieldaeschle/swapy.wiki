@@ -1,11 +1,11 @@
 ## swapy
 
-###  `app() -> callable`
+####  `app() -> callable`
 Returns the built app
 
 ***
 
-### `config(cfg) -> None`
+#### `config(cfg) -> None`
 A short function for all other setting functions like: include, ssl, error, favicon etc.
 It also handles the entry 'environment' key which can contains 'production' and 'development' or just global variables.
 The variables can used by extensions.
@@ -26,7 +26,7 @@ The variables can used by extensions.
 
 ***
 
-### `environment() -> None`
+#### `environment() -> None`
 Sets the given data as environment
 
 The keys "production" and "development" are reserved.
@@ -58,7 +58,7 @@ If the app starts without debug mode the "host" key with the value "0.0.0.0" is 
 
 ***
 
-### `error(f) -> None`
+#### `error(f) -> None`
 Registers a function as error handler.
 
 <table>
@@ -76,7 +76,7 @@ Registers a function as error handler.
 
 ***
 
-### `favicon(path) -> None`
+#### `favicon(path) -> None`
 Registers a route to the favicon.
 
 <table>
@@ -94,7 +94,7 @@ Registers a route to the favicon.
 
 ***
 
-### `file(path, name=None) -> FileWrapper`
+#### `file(path, name=None) -> FileWrapper`
 Returns a file response.
 
 <table>
@@ -117,7 +117,7 @@ Returns a file response.
 
 ***
 
-### `get_env(key) -> object`
+#### `get_env(key) -> object`
 Returns the value of the give key in environment variables.
 
 <table>
@@ -135,7 +135,7 @@ Returns the value of the give key in environment variables.
 
 ***
 
-### `include(module, prefix='') -> None`
+#### `include(module, prefix='') -> None`
 Includes a source module into the target module.
 
 <table>
@@ -158,7 +158,7 @@ Includes a source module into the target module.
 
 ***
 
-### `not_found(f) -> None`
+#### `not_found(f) -> None`
 Registers a function as 404 error handler.
 
 <table>
@@ -176,7 +176,7 @@ Registers a function as 404 error handler.
 
 ***
 
-### `on(url='/', methods=('GET', 'POST', 'PUT', 'DELETE')) -> callable`
+#### `on(url='/', methods=('GET', 'POST', 'PUT', 'DELETE')) -> callable`
 Route registerer for all http methods.
 
 <table>
@@ -199,7 +199,7 @@ Route registerer for all http methods.
 
 ***
 
-### `on_delete(url='/') -> callable`
+#### `on_delete(url='/') -> callable`
 Route registerer for DELETE http method.
 
 <table>
@@ -217,7 +217,7 @@ Route registerer for DELETE http method.
 
 ***
 
-### `on_delete(url='/') -> callable`
+#### `on_delete(url='/') -> callable`
 Route registerer for DELETE http method.
 
 <table>
@@ -235,7 +235,7 @@ Route registerer for DELETE http method.
 
 ***
 
-### `on_get(url='/') -> callable`
+#### `on_get(url='/') -> callable`
 Route registerer for GET http method.
 
 <table>
@@ -253,7 +253,7 @@ Route registerer for GET http method.
 
 ***
 
-### `on_post(url='/') -> callable`
+#### `on_post(url='/') -> callable`
 Route registerer for POST http method.
 
 <table>
@@ -271,7 +271,7 @@ Route registerer for POST http method.
 
 ***
 
-### `on_put(url='/') -> callable`
+#### `on_put(url='/') -> callable`
 Route registerer for PUT http method.
 
 <table>
@@ -289,7 +289,7 @@ Route registerer for PUT http method.
 
 ***
 
-### `redirect(location, code=301) -> Response`
+#### `redirect(location, code=301) -> Response`
 Returns a redirect response.
 
 <table>
@@ -312,7 +312,7 @@ Returns a redirect response.
 
 ***
 
-### `render(file_path, **kwargs) -> str`
+#### `render(file_path, **kwargs) -> str`
 Returns a rendered HTML file.
 
 <table>
@@ -335,7 +335,7 @@ Returns a rendered HTML file.
 
 ***
 
-### `run(host='127.0.0.1', port=5000, debug=False, module_name=None) -> None`
+#### `run(host='127.0.0.1', port=5000, debug=False, module_name=None) -> None`
 Runs the app.
 
 <table>
@@ -368,7 +368,7 @@ Runs the app.
 
 ***
 
-### `set_env(key, value) -> None`
+#### `set_env(key, value) -> None`
 Sets a value for a key in the global environment
 
 <table>
@@ -391,7 +391,7 @@ Sets a value for a key in the global environment
 
 ***
 
-### `shared(directory) -> None`
+#### `shared(directory) -> None`
 Registers a directory as shared.
 
 <table>
@@ -409,7 +409,7 @@ Registers a directory as shared.
 
 ***
 
-### `ssl(host='127.0.0.1', path=None) -> None`
+#### `ssl(host='127.0.0.1', path=None) -> None`
 Registers SSL.
 
 <table>
@@ -432,7 +432,7 @@ Registers SSL.
 
 ***
 
-### `use(*middlewares_) -> None`
+#### `use(*middlewares_) -> None`
 Registers middlewares for global use.
 
 <table>
