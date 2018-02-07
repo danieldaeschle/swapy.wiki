@@ -239,7 +239,7 @@ Route registerer for DELETE http method.
     <td>str</td>
     <td></td>
   </tr>
-</table>#
+</table>
 
 ***
 
