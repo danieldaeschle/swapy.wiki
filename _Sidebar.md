@@ -29,4 +29,5 @@
 * [Sessions](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#sessions)
 
 [Testing](https://github.com/danieldaeschle/swapy/wiki/Testing)
+
 [Documentation](https://github.com/danieldaeschle/swapy/wiki/Documentation)
