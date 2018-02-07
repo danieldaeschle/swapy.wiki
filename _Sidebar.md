@@ -27,3 +27,5 @@
 * [Config](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#config)
 * [Cookies](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#cookies)
 * [Sessions](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#sessions)
+
+[Testing](https://github.com/danieldaeschle/swapy/wiki/Testing)
