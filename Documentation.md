@@ -454,7 +454,7 @@ Registers middlewares for global use.
 ## Module `swapy.middelwares`
 *Coming Soon...*
 
-### Module `swapy.testing`
+## Module `swapy.testing`
 *Coming Soon...*
 
 ## Module `swapy._utils`
