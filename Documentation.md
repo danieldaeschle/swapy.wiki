@@ -1,6 +1,6 @@
 Version: `alpha-0.2`
 
-* [swapy]https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapy)
+* [swapy](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapy)
 * [swapy.wrappers](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapywrappers)
 * [swapy.middlewares](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapymiddelwares)
 * [swapy.testing](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapytesting)
