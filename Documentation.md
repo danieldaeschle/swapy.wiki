@@ -42,12 +42,14 @@ All keys in "production" are used if the app runs without the debug=True.
 I the other case "development" is used.
 
 Example:
-   'production': {
-       'host': '0.0.0.0'
-    },
-    'development': {
-        'host': '127.0.0.1'
-    }
+```Python
+'production': {
+    'host': '0.0.0.0'
+},
+'development': {
+    'host': '127.0.0.1'
+}
+```
 
 If the app starts without debug mode the "host" key with the value "0.0.0.0" is the priority value.
 
