@@ -167,10 +167,85 @@ Example:
 ```
 
 ## Config
-*Coming Soon...*
+Using a setting function (like above `ssh`, `include` etc.) for everything is maybe not the prettiest solution. In this case you can use the `config` function.
+
+It is simple like everything else too.
+```Python
+...
+config({
+    'ssh': '127.0.0.1',
+    'use': JsonException,
+    'environment': {
+        'secret_key': 'i_am_secret'
+    }
+})
+...
+```
+You can use everything which is a config function, `error` and `include` etc.
+
+You also can use multiple middlewares using a list like:
+```Python
+config({
+    'use': [JsonMiddleware, ExpectKeysMiddleware]
+})
+```
 
 ## Cookies
-*Coming Soon...*
+You can get access to cookies on the request object.
+
+```Python
+@on()
+def root(req):
+    cookies = req.cookies  # returns a dict
+    ...
+```
+
+If you want to set new cookies to the response you have to create the response object manually.
+```Python
+from swapy.wrappers import Response
+
+@on()
+def root():
+    res = Response('Hello swapy!')
+    res.set_cookie('key', 'value')
+    return res
+```
+
+#### Secure Cookie
+There are also secure cookies.
+Gettig secure cookies is like on default cookies.
+```Python
+@on()
+def root(req):
+    secure_cookies = req.secure_cookie  # returns a dict
+    my_value = secure_cookies['key']
+    ...
+```
+Setting secure cookies is different to default cookies because there is only one cookie which will be set on the clinet. It contains all your data.
+```Python
+@on()
+def root(req):
+    req.secure_cookie['my_key'] = 'my_value'
+    ...
+```
+**You should never set important data in secure cookies because it isn't save enough.**
+But it is more secure than default cookies :)
 
 ## Sessions
-*Coming Soon...*
+It is simple like secure cookies. Here a example for setting and for getting values in sessions.
+
+**Setting values to a session**
+```Python
+@on()
+def root(req):
+    req.session['my_key'] = 'my_value'
+    ...
+```
+
+**Getting values from a session**
+```Python
+@on()
+def root(req):
+    my_value = req.session['my_key']
+    ...
+```
