@@ -1,4 +1,4 @@
-## swapy
+## Module `swapy`
 
 ####  `app() -> callable`
 Returns the built app
@@ -447,3 +447,15 @@ Registers middlewares for global use.
     <td>Arguments of middlewares (decorators)</td>
   </tr>
 </table>
+
+## Module `swapy.wrappers`
+*Coming Soon...*
+
+## Module `swapy.middelwares`
+*Coming Soon...*
+
+### Module `swapy.testing`
+*Coming Soon...*
+
+## Module `swapy._utils`
+*Coming Soon...*
