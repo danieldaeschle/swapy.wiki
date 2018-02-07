@@ -225,24 +225,6 @@ Route registerer for DELETE http method.
 
 ***
 
-#### `on_delete(url='/') -> callable`
-Route registerer for DELETE http method.
-
-<table>
-  <tr>
-    <td><b>Parameter</b></td>
-    <td><b>Type</b></td>
-    <td><b>Desctiption</b></td>
-  </tr>
-  <tr>
-    <td>url (optional)</td>
-    <td>str</td>
-    <td></td>
-  </tr>
-</table>
-
-***
-
 #### `on_get(url='/') -> callable`
 Route registerer for GET http method.
 
