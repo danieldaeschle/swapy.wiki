@@ -34,4 +34,6 @@ Welcome to the swapy wiki!
 
 [Testing](https://github.com/danieldaeschle/swapy/wiki/Testing)
 
+[Deployment](https://github.com/danieldaeschle/swapy/wiki/Deployment)
+
 [Documentation](https://github.com/danieldaeschle/swapy/wiki/Documentation)
