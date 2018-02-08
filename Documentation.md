@@ -4,7 +4,7 @@ Version: `alpha-0.2`
 * [swapy.wrappers](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapywrappers)
 * [swapy.middlewares](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapymiddelwares)
 * [swapy.testing](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapytesting)
-* [swapy._utils](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapy_utils)
+* [swapy._utils](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapy_utils) (Internal use)
 
 ## Module `swapy`
 
@@ -104,7 +104,7 @@ Registers a route to the favicon.
 
 ***
 
-#### `file(path, name=None) -> FileWrapper`
+#### `file(path, name=None) -> FileWrapper` [Ref](http://werkzeug.pocoo.org/docs/0.14/wsgi/#werkzeug.wsgi.FileWrapper)
 Returns a file response.
 
 <table>
@@ -281,7 +281,7 @@ Route registerer for PUT http method.
 
 ***
 
-#### `redirect(location, code=301) -> Response`
+#### `redirect(location, code=301) -> Response` [Ref](https://github.com/danieldaeschle/swapy/wiki/Documentation#class-response)
 Returns a redirect response.
 
 <table>
@@ -441,7 +441,139 @@ Registers middlewares for global use.
 </table>
 
 ## Module `swapy.wrappers`
-*Coming Soon...*
+### class `Request(BaseRequest)`
+Request class which inherits from werkzeug's request class. It adds the json function.
+
+<table>
+  <tr>
+    <td><b>Attribute</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>session</td>
+    <td><a href="http://werkzeug.pocoo.org/docs/0.14/contrib/sessions/#werkzeug.contrib.sessions.Session">Session</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>state</td>
+    <td><a href="#">State</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>url_args</td>
+    <td>dict</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>json</td>
+    <td>dict</td>
+    <td>Returns dict from json string if available</td>
+  </tr>
+  <tr>
+    <td>secure_cookie</td>
+    <td><a href="http://werkzeug.pocoo.org/docs/0.14/contrib/securecookie/#werkzeug.contrib.securecookie.SecureCookie">SecureCookie</a></td>
+    <td>Returns the secure cookie object from werkzeug</td>
+  </tr>
+</table>
+<br>
+
+#### `get_secure_cookie() -> SecureCookie` [Ref](http://werkzeug.pocoo.org/docs/0.14/contrib/securecookie/#werkzeug.contrib.securecookie.SecureCookie)
+Returns the secure cookie object from werkzeug.
+
+***
+
+### class `Response`
+Example: `res = Response('content', 200, {'my_header': 'value'})`
+<table>
+  <tr>
+    <td><b>Attribute</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>content</td>
+    <td>str | <a href="http://werkzeug.pocoo.org/docs/0.14/wsgi/#werkzeug.wsgi.FileWrapper">FileWrapper</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>code</td>
+    <td>int</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>headers</td>
+    <td>dict</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>cookies</td>
+    <td>dict</td>
+    <td>Setter and getter property for cookies</td>
+  </tr>
+</table>
+<br>
+
+#### `__init__(content, code=200, headers=None) -> None`
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>content</td>
+    <td>str</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>code</td>
+    <td>int (optional)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>headers</td>
+    <td>dict (optional)</td>
+    <td></td>
+  </tr>
+</table>
+
+#### `set_cookies(data) -> None`
+Adds cookies to the current
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>data</td>
+    <td>dict</td>
+    <td></td>
+  </tr>
+</table>
+
+#### `get_cookies() -> dict`
+Returns all set cookies.
+
+***
+
+#### `response_from(args) -> Response` [Ref](https://github.com/danieldaeschle/swapy/wiki/Documentation#class-response)
+Casts a result from a route function into a response object
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>args</td>
+    <td>list, tuple | <a href="https://github.com/danieldaeschle/swapy/wiki/Documentation#class-response">Response</a></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Module `swapy.middelwares`
 *Coming Soon...*
