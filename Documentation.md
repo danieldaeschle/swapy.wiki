@@ -579,7 +579,21 @@ Casts a result from a route function into a response object
 *Coming Soon...*
 
 ## Module `swapy.testing`
-*Coming Soon...*
+#### `client(app) -> Client` [Ref](http://werkzeug.pocoo.org/docs/0.14/test/#werkzeug.test.Client)
+Returns the werkzeug Client class with the Response class
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>app</td>
+    <td>callable</a></td>
+    <td>The application function</td>
+  </tr>
+</table>
 
 ## Module `swapy._utils`
 *Coming Soon...*
