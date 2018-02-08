@@ -576,9 +576,157 @@ Casts a result from a route function into a response object
 </table>
 
 ## Module `swapy.middelwares`
-*Coming Soon...*
+
+<table>
+  <tr>
+    <td><b>Attribute</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>JsonException</td>
+    <td>callable</td>
+    <td>Alias for <a href="#json_exceptionerror---str">json_exception</a></td>
+  </tr>
+  <tr>
+    <td>DefaultException</td>
+    <td>callable</td>
+    <td>Alias for <a href="#default_exceptionerror---str">default_exception</a></td>
+  </tr>
+  <tr>
+    <td>JsonMiddleware</td>
+    <td>callable</td>
+    <td>Alias for <a href="#json_middlewaref---callable">json_middleware</a></td>
+  </tr>
+  <tr>
+    <td>HtmlMiddleware</td>
+    <td>callable</td>
+    <td>Alias for <a href="#html_middlewaref---callable">html_middleware</a></td>
+  </tr>
+  <tr>
+    <td>CorsMiddleware</td>
+    <td>callable</td>
+    <td>Alias for <a href="#cors_middlewaref---callable">cors_middleware</a></td>
+  </tr>
+  <tr>
+    <td>ExpectKeysMiddleware</td>
+    <td>callable</td>
+    <td>Alias for <a href="#expect_keys_middlewaref---callable">expect_keys_middleware</a></td>
+  </tr>
+</table>
+
+***
+
+#### `json_exception(error) -> str`
+Exception middleware which returns the error as JSON string.
+`-> {"message": error, "status_code": code}`
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>error</td>
+    <td>Exception</td>
+    <td>The exception object</td>
+  </tr>
+</table>
+
+***
+
+#### `default_exception(error) -> str`
+Default exception middleware.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>error</td>
+    <td>Exception</td>
+    <td>The exception object</td>
+  </tr>
+</table>
+
+***
+
+#### `json_middleware(f) -> callable`
+Returns every output from an route which has the JSON middleware to a JSON string.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>f</td>
+    <td>callable</td>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+#### `html_middleware(f) -> callable`
+Appends a 'text/html' Content-Type header to each response from a route.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>f</td>
+    <td>callable</td>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+#### `cors_middleware(f) -> callable`
+Appends CORS headers to each response from a route.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>f</td>
+    <td>callable</td>
+    <td></td>
+  </tr>
+</table>
+
+***
+
+#### `expect_keys_middleware(f) -> callable`
+Returns a 400 error to the client if the route function tries to get a key from an object and cause a KeyError.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>f</td>
+    <td>callable</td>
+    <td></td>
+  </tr>
+</table>
+
 
 ## Module `swapy.testing`
+
 #### `client(app) -> Client` [Ref](http://werkzeug.pocoo.org/docs/0.14/test/#werkzeug.test.Client)
 Returns the werkzeug Client class with the Response class
 
