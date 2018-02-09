@@ -1,4 +1,4 @@
-Version: `alpha-0.2`
+Version: `alpha-0.2.1`
 
 * [swapy](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapy)
 * [swapy.wrappers](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapywrappers)
