@@ -8,7 +8,7 @@ Version: `alpha-0.2`
 
 ## Module `swapy`
 
-####  `app() -> callable`
+####  `app() -> function`
 Returns the built app
 
 ***
@@ -79,8 +79,8 @@ Registers a function as error handler.
   </tr>
   <tr>
     <td>f</td>
-    <td>callable</td>
-    <td>Callable should receive an Exception object as parameter</td>
+    <td>function</td>
+    <td>Function should receive an Exception object as parameter</td>
   </tr>
 </table>
 
@@ -179,14 +179,14 @@ Registers a function as 404 error handler.
   </tr>
   <tr>
     <td>f</td>
-    <td>callable</td>
-    <td>Callable should receive an Exception object as parameter</td>
+    <td>function</td>
+    <td>Functionshould receive an Exception object as parameter</td>
   </tr>
 </table>
 
 ***
 
-#### `on(url='/', methods=('GET', 'POST', 'PUT', 'DELETE')) -> callable`
+#### `on(url='/', methods=('GET', 'POST', 'PUT', 'DELETE')) -> function`
 Route registerer for all http methods.
 
 <table>
@@ -209,7 +209,7 @@ Route registerer for all http methods.
 
 ***
 
-#### `on_delete(url='/') -> callable`
+#### `on_delete(url='/') -> function`
 Route registerer for DELETE http method.
 
 <table>
@@ -227,7 +227,7 @@ Route registerer for DELETE http method.
 
 ***
 
-#### `on_get(url='/') -> callable`
+#### `on_get(url='/') -> function`
 Route registerer for GET http method.
 
 <table>
@@ -245,7 +245,7 @@ Route registerer for GET http method.
 
 ***
 
-#### `on_post(url='/') -> callable`
+#### `on_post(url='/') -> function`
 Route registerer for POST http method.
 
 <table>
@@ -263,7 +263,7 @@ Route registerer for POST http method.
 
 ***
 
-#### `on_put(url='/') -> callable`
+#### `on_put(url='/') -> function`
 Route registerer for PUT http method.
 
 <table>
@@ -435,7 +435,7 @@ Registers middlewares for global use.
   </tr>
   <tr>
     <td>middlewares_</td>
-    <td>callable[]</td>
+    <td>function[]</td>
     <td>Arguments of middlewares (decorators)</td>
   </tr>
 </table>
@@ -585,33 +585,33 @@ Casts a result from a route function into a response object
   </tr>
   <tr>
     <td>JsonException</td>
-    <td>callable</td>
+    <td>function</td>
     <td>Alias for <a href="#json_exceptionerror---str">json_exception</a></td>
   </tr>
   <tr>
     <td>DefaultException</td>
-    <td>callable</td>
+    <td>function</td>
     <td>Alias for <a href="#default_exceptionerror---str">default_exception</a></td>
   </tr>
   <tr>
     <td>JsonMiddleware</td>
-    <td>callable</td>
-    <td>Alias for <a href="#json_middlewaref---callable">json_middleware</a></td>
+    <td>function</td>
+    <td>Alias for <a href="#json_middlewaref---function">json_middleware</a></td>
   </tr>
   <tr>
     <td>HtmlMiddleware</td>
-    <td>callable</td>
-    <td>Alias for <a href="#html_middlewaref---callable">html_middleware</a></td>
+    <td>function</td>
+    <td>Alias for <a href="#html_middlewaref---function">html_middleware</a></td>
   </tr>
   <tr>
     <td>CorsMiddleware</td>
-    <td>callable</td>
-    <td>Alias for <a href="#cors_middlewaref---callable">cors_middleware</a></td>
+    <td>function</td>
+    <td>Alias for <a href="#cors_middlewaref---function">cors_middleware</a></td>
   </tr>
   <tr>
     <td>ExpectKeysMiddleware</td>
-    <td>callable</td>
-    <td>Alias for <a href="#expect_keys_middlewaref---callable">expect_keys_middleware</a></td>
+    <td>function</td>
+    <td>Alias for <a href="#expect_keys_middlewaref---function">expect_keys_middleware</a></td>
   </tr>
 </table>
 
@@ -654,7 +654,7 @@ Default exception middleware.
 
 ***
 
-#### `json_middleware(f) -> callable`
+#### `json_middleware(f) -> function`
 Returns every output from an route which has the JSON middleware to a JSON string.
 
 <table>
@@ -665,14 +665,14 @@ Returns every output from an route which has the JSON middleware to a JSON strin
   </tr>
   <tr>
     <td>f</td>
-    <td>callable</td>
+    <td>function</td>
     <td></td>
   </tr>
 </table>
 
 ***
 
-#### `html_middleware(f) -> callable`
+#### `html_middleware(f) -> function`
 Appends a 'text/html' Content-Type header to each response from a route.
 
 <table>
@@ -683,14 +683,14 @@ Appends a 'text/html' Content-Type header to each response from a route.
   </tr>
   <tr>
     <td>f</td>
-    <td>callable</td>
+    <td>function</td>
     <td></td>
   </tr>
 </table>
 
 ***
 
-#### `cors_middleware(f) -> callable`
+#### `cors_middleware(f) -> function`
 Appends CORS headers to each response from a route.
 
 <table>
@@ -701,14 +701,14 @@ Appends CORS headers to each response from a route.
   </tr>
   <tr>
     <td>f</td>
-    <td>callable</td>
+    <td>function</td>
     <td></td>
   </tr>
 </table>
 
 ***
 
-#### `expect_keys_middleware(f) -> callable`
+#### `expect_keys_middleware(f) -> function`
 Returns a 400 error to the client if the route function tries to get a key from an object and cause a KeyError.
 
 <table>
@@ -719,7 +719,7 @@ Returns a 400 error to the client if the route function tries to get a key from 
   </tr>
   <tr>
     <td>f</td>
-    <td>callable</td>
+    <td>function</td>
     <td></td>
   </tr>
 </table>
@@ -738,7 +738,7 @@ Returns the werkzeug Client class with the Response class
   </tr>
   <tr>
     <td>app</td>
-    <td>callable</a></td>
+    <td>function</a></td>
     <td>The application function</td>
   </tr>
 </table>
