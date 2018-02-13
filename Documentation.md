@@ -1610,9 +1610,9 @@ Environment class. I need it that it can be referenced.
     <td></td>
   </tr>
   <tr>
-	  <td>data</td>
-	  <td>dict</td>
-	  <td></td>
+    <td>data</td>
+    <td>dict</td>
+    <td></td>
   </tr>
   <tr>
     <td>development (optional)</td>
@@ -1624,6 +1624,7 @@ Environment class. I need it that it can be referenced.
     <td>dict</td>
     <td></td>
   </tr>
+</table>
 <br>
 
 #### `__repr__() -> dict`
