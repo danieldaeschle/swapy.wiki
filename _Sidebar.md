@@ -31,5 +31,7 @@
 [Testing](https://github.com/danieldaeschle/swapy/wiki/Testing)
 
 [Deployment](https://github.com/danieldaeschle/swapy/wiki/Deployment)
+* [Gunicorn](https://github.com/danieldaeschle/swapy/wiki/Deployment#gunicorn)
+* [Docker](https://github.com/danieldaeschle/swapy/wiki/Deployment#docker)
 
 [Documentation](https://github.com/danieldaeschle/swapy/wiki/Documentation)
