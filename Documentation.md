@@ -1,4 +1,5 @@
 
+
 Version: `alpha-0.2.1`
 
 * [swapy](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapy)
@@ -436,7 +437,7 @@ Registers middlewares for global use.
   </tr>
   <tr>
     <td>middlewares_</td>
-    <td>function[]</td>
+    <td>list</td>
     <td>Arguments of middlewares (decorators)</td>
   </tr>
 </table>
@@ -1901,10 +1902,219 @@ Returns the route by name (url).
   <tr>
     <td>name</td>
     <td>str</td>
-    <td>Url of the route</td>
+    <td>URL of the route</td>
   </tr>
 </table>
 
 ***
 
-*More is coming soon...*
+#### `include(module, target, prefix='') -> None`
+Includes all functions from source module into the target module.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>Name of the source module</td>
+  </tr>
+  <tr>
+    <td>target</td>
+    <td>str</td>
+    <td>Name of the target module</td>
+  </tr>
+  <tr>
+    <td>prefix</td>
+    <td>str (optional)</td>
+    <td>Route prefix for functions of the source module</td>
+  </tr>
+</table>
+
+***
+
+#### `init(module) -> None`
+Adds a [state](#class-state) object for every module into the modules list.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>The name of the module which should be initialized</td>
+  </tr>
+</table>
+
+***
+
+#### `not_found(module, f) -> None`
+Registers "not found" function for the 404 error.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>Name of the module</td>
+  </tr>
+  <tr>
+    <td>f</td>
+    <td>function</td>
+    <td>Function which will be registered</td>
+  </tr>
+</table>
+
+***
+
+#### `not_found_handler(e, module) -> Response | Exception` 
+Error handler if the route is not found and returns a werkzeug Response object or an exception object.
+
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>e</td>
+    <td>Exception</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>Name of the module</td>
+  </tr>
+</table>
+
+***
+
+#### `register_route(module, url='/', methods=('GET', 'POST', 'PUT', 'DELETE')) -> function`
+Adds a route to the module which calls this and returns the decorator which registers a function.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>name of the module</td>
+  </tr>
+  <tr>
+    <td>url (optional)</td>
+    <td>str</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>methods (optional)</td>
+    <td>list | tuple</td>
+    <td>HTTP methods as strings</td>
+  </tr>
+</table>
+
+***
+
+#### `shared(frame, directory) -> None`
+Adds a directory as shared for the given module.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>frame</td>
+    <td>Frame</td>
+    <td>Frame of the module</td>
+  </tr>
+  <tr>
+    <td>directory</td>
+    <td>str</td>
+    <td>Absolute path or relative path</td>
+  </tr>
+</table>
+
+***
+
+#### `ssl(module, host='127.0.0.1', path=None) -> None`
+Adds SSL support for development.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>Name of the module</td>
+  </tr>
+  <tr>
+    <td>host (optional)</td>
+    <td>str</td>
+    <td>Domain or IP of the server</td>
+  </tr>
+  <tr>
+    <td>path (optional)</td>
+    <td>str</td>
+    <td>Path to cert files (without .crt and .key ending). If empty you have to install python OpenSSL lib.</td>
+  </tr>
+</table>
+
+***
+
+#### `state(module) -> State` [Ref](#class-state)
+Returns state of the given module.
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>Name of the module</td>
+  </tr>
+</table>
+
+***
+
+#### `use(*middlewares_) -> None`
+Registers middlewares.
+
+
+<table>
+  <tr>
+    <td><b>Parameter</b></td>
+    <td><b>Type</b></td>
+    <td><b>Desctiption</b></td>
+  </tr>
+  <tr>
+    <td>module</td>
+    <td>str</td>
+    <td>Name of the module</td>
+  </tr>
+    <td>middlewares_</td>
+    <td>list</td>
+    <td>List of decorators / middlewares (functions)</td>
+  </tr>
+</table>
