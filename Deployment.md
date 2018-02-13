@@ -1,5 +1,5 @@
 ## Gunicorn
-Installing gunicorn on linux with `pip3 install gunicorn`.
+Installing gunicorn on **linux** with `pip3 install gunicorn`.
 
 Using it with: `gunicorn -w 4 -b 0.0.0.0:4000 app:application`<br>
 This line means 4 threads on public domain with port 4000 using the application in `app.py`.
