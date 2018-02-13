@@ -1651,6 +1651,7 @@ Sets a value for the given key in this environment.
     <td>object</td>
     <td></td>
   </tr>
+</table>
 <br>
 
 #### `get(key) -> object`
@@ -1669,6 +1670,7 @@ Example: `environment['my_item']`
     <td>str</td>
     <td></td>
   </tr>
+</table>
 <br>
 
 #### `parse(data) -> None`
@@ -1685,6 +1687,7 @@ Parses the environment dict data into this class.
     <td>dict</td>
     <td></td>
   </tr>
+</table>
 <br>
 
 #### `set(key, value, runtime=None) -> None`
@@ -1711,6 +1714,7 @@ Sets a value for the given key in this environment.
     <td>str (optional)</td>
     <td>Should be 'development' or 'production'</td>
   </tr>
+</table>
 
 ***
 
