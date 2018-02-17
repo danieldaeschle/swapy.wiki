@@ -13,6 +13,7 @@
 * [Modules](https://github.com/danieldaeschle/swapy/wiki/Quickstart#modules)
 
 [Dive Deeper](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper)
+* [Request object](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#request-object)
 * [Shared Directory](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#shared-directory)
 * [Environment Variables](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#environment-variables)
 * [SSL](https://github.com/danieldaeschle/swapy/wiki/Dive-Deeper#ssl)
