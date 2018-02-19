@@ -441,7 +441,7 @@ Registers middlewares for global use.
 </table>
 
 ## Module `swapy.wrappers`
-### class `Request(BaseRequest)`
+### class `Request(BaseRequest)` [Ref](http://werkzeug.pocoo.org/docs/0.14/wrappers/#werkzeug.wrappers.BaseRequest)
 Request class which inherits from werkzeug's request class. It adds the json function.
 
 <table>
