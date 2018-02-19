@@ -929,7 +929,7 @@ Sets a value for the given key in this environment.
   <tr>
     <td>routes</td>
     <td>dict</td>
-    <td></td>
+    <td>Contains all registered routes.<br>Example: <code>{'/': {'function': function, 'on_error': function, 'url': str}}</code></td>
   </tr>
   <tr>
     <td>ssl</td>
