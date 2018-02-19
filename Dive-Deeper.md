@@ -1,5 +1,51 @@
 ## Request object
-*Coming Soon*
+If you need some information from the request you can easly add an attribute to your function.
+```Python
+@on()
+def root(req):
+    pass
+```
+This attribute is a [Request](https://github.com/danieldaeschle/swapy/wiki/Documentation#class-requestbaserequest) object.
+
+**Getting json data**
+```
+@on()
+def root(req):
+    data = req.json
+```
+
+**Getting forms data**
+```
+@on()
+def root(req):
+    data = req.form
+```
+And other attributes of the request class are:
+
+<table>
+  <tr>
+    <td>req.data</td>
+    <td>raw data</td>
+  </tr>
+  <tr>
+    <td>req.cookies</td>
+    <td>cookies</td>
+  </tr>
+  <tr>
+    <td>req.args</td>
+    <td>URL parameters</td>
+  </tr>
+  <tr>
+    <td>req.files</td>
+    <td>From files</td>
+  </tr>
+  <tr>
+    <td>req.headers</td>
+    <td>Headers</td>
+  </tr>
+</table>
+
+More at [Request](https://github.com/danieldaeschle/swapy/wiki/Documentation#class-requestbaserequest-ref) and [BaseRequest](http://werkzeug.pocoo.org/docs/0.14/wrappers/#werkzeug.wrappers.BaseRequest)
 
 ## Shared Directory
 If you want to share a directory directly over swapy you can simply use:
