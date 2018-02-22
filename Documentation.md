@@ -1,4 +1,4 @@
-Version: `alpha-0.2.1`
+Version: `alpha-0.2.2`
 
 * [swapy](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapy)
 * [swapy.wrappers](https://github.com/danieldaeschle/swapy/wiki/Documentation#module-swapywrappers)
@@ -324,6 +324,11 @@ Returns a rendered HTML file.
     <td>Additional arguments which will forward to the template</td>
   </tr>
 </table>
+
+***
+
+#### `routes() -> list`
+Returns a list of all registered routes
 
 ***
 
